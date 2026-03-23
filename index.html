@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InMo - AI Fitness Trainer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <nav class="navbar">
+        <div class="container container-nav">
+            <div class="logo">
+                <img src="../src/assets/inmo_logo.png" alt="InMo Logo" class="logo-img">
+                <span class="logo-text">InMo</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#download" class="cta-mini">Download</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-glow"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="reveal">Your AI <span class="text-grad">Personal Trainer</span></h1>
+                <p class="reveal delay-1">Master your posture and unlock your potential with real-time AI feedback.
+                    Professional fitness guidance, right from your device.</p>
+                <div class="hero-btns reveal delay-2">
+                    <a href="#download" class="btn primary-btn">Download for Windows</a>
+                    <a href="#features" class="btn secondary-btn">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Engineered for <span class="text-grad">Excellence</span></h2>
+                <p>Sophisticated technology meet seamless fitness tracking.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card reveal delay-1">
+                    <div class="icon-box">🧠</div>
+                    <h3>AI Pose Detection</h3>
+                    <p>Advanced neural networks analyze your form in real-time, ensuring every rep is performed
+                        perfectly.</p>
+                </div>
+                <div class="feature-card reveal delay-2">
+                    <div class="icon-box">🔒</div>
+                    <h3>Privacy-First</h3>
+                    <p>All video analysis happens locally on your device. Your data stays Yours. No cloud uploads
+                        needed.</p>
+                </div>
+                <div class="feature-card reveal delay-3">
+                    <div class="icon-box">📊</div>
+                    <h3>Insightful Analytics</h3>
+                    <p>Track your consistency with activity heatmaps and detailed session accuracy charts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text reveal">
+                <h2>Natural Alignment. <br><span class="text-grad">Maximum Impact.</span></h2>
+                <p>InMo isn't just a timer; it's a precision tool designed to prevent injury and maximize the efficiency
+                    of your planks and wall sits. Our AI understands human biomechanics to keep you in the "Green Zone."
+                </p>
+                <ul class="check-list">
+                    <li>Real-time posture correction</li>
+                    <li>Automatic session recording</li>
+                    <li>Streak tracking & consistency goals</li>
+                </ul>
+            </div>
+            <div class="about-visual reveal delay-1">
+                <div class="app-window-placeholder">
+                    <img src="demo1.png" alt="InMo Preview" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="photos" class="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>App <span class="text-grad">Showcase</span></h2>
+                <p>A glimpse into the professional InMo interface.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal delay-1">
+                    <img src="demo.png" alt="InMo Interface 1">
+                </div>
+                <div class="gallery-item reveal delay-2">
+                    <img src="demo1.png" alt="InMo Interface 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download" class="download-cta">
+        <div class="container">
+            <div class="cta-card reveal">
+                <h2>Ready to <span class="text-grad">Transform?</span></h2>
+                <p>Start your journey to perfect posture today. Download InMo for Windows.</p>
+                <a href="../dist/InMo AI Trainer Setup 1.0.0.exe" class="btn primary-btn large">Download Now
+                    <span>v1.0.0</span></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">InMo <span>AI Fitness</span></div>
+                <p class="text-muted">&copy; <span id="year"></span> Integrated Motion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
